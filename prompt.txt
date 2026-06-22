@@ -1,0 +1,3 @@
+// AI prompt used
+
+Analyze this broken HTML/CSS pricing card. Fix all HTML and CSS errors, improve the layout, make the button responsive and interactive, add hover effects, and refactor the card into a reusable component using HTML, CSS, and JavaScript. Create a Card(title, price, features) function that can generate multiple pricing cards. Ensure the design is clean, responsive, and maintainable.
